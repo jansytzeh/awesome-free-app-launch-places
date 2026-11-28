@@ -58,6 +58,7 @@ People compare tools here, and search engines and AI assistants read these pages
 - [SoftwareSuggest](https://www.softwaresuggest.com/vendors) - Free listing for business software only. Skip it for a consumer app.
 - [Trustpilot](https://signup.business.trustpilot.com/create-account) - Free business profile, no card. A place for your first reviews.
 - [Dang.ai](https://dang.ai/submit) - For AI tools. The free tier asks for a link back and takes up to 4 weeks.
+- [MEDIAPRONET](https://mediapronet.com/submit) - Directory of new startups, SaaS tools and indie products. The free listing needs its badge on your homepage, waits at least 7 days, shows as Unverified and gets a nofollow link; paid plans are one-time from $19.
 
 ## Stores and showcases
 
