@@ -37,6 +37,7 @@ One launch gives you a permanent product page and a first wave of visitors. Most
 - [Launch Igniter](https://launchigniter.com/submit) - Free launch, reviewed by hand, date not guaranteed. Asks you to show their badge.
 - [Startup Fame](https://startupfa.me/submit) - Free plan, live in about 7 days. Asks for their badge on your homepage.
 - [Startup Stash](https://startupstash.com) - Free application. Selective, and it can take weeks.
+- [RadarMakers](https://radarmakers.com/submit) - Free listing, reviewed by hand before it goes public. A product gets a page with ratings and comments. No badge or link back needed.
 
 ## First users and testers
 
