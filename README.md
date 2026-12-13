@@ -58,6 +58,7 @@ People compare tools here, and search engines and AI assistants read these pages
 - [SoftwareSuggest](https://www.softwaresuggest.com/vendors) - Free listing for business software only. Skip it for a consumer app.
 - [Trustpilot](https://signup.business.trustpilot.com/create-account) - Free business profile, no card. A place for your first reviews.
 - [Dang.ai](https://dang.ai/submit) - For AI tools. The free tier asks for a link back and takes up to 4 weeks.
+- [Stepthrough AI Tools Directory](https://ynteractive.com/content/ai-tools/submit) - For AI tools. Free, reviewed listing with a normal link and no link back required. The catch: the free queue takes about 30 days.
 
 ## Stores and showcases
 
