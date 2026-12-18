@@ -58,6 +58,7 @@ People compare tools here, and search engines and AI assistants read these pages
 - [SoftwareSuggest](https://www.softwaresuggest.com/vendors) - Free listing for business software only. Skip it for a consumer app.
 - [Trustpilot](https://signup.business.trustpilot.com/create-account) - Free business profile, no card. A place for your first reviews.
 - [Dang.ai](https://dang.ai/submit) - For AI tools. The free tier asks for a link back and takes up to 4 weeks.
+- [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups/blob/main/contributing.md) - Curated GitHub directory of indie-built AI startups (bootstrapped, pre-seed, or angel-funded). Free to list via a pull request; asks you to star the repository first.
 
 ## Stores and showcases
 
