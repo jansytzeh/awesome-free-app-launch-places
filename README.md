@@ -25,6 +25,7 @@ One launch gives you a permanent product page and a first wave of visitors. Most
 - [Product Hunt](https://www.producthunt.com) - Launching is free. Product page, tagline, media, and a launch day you pick.
 - [Uneed](https://uneed.best/submit-a-tool) - Free queue, about 50 days out. A paid fast lane exists; you do not need it.
 - [Fazier](https://fazier.com/submit) - Free tier, reviewed within 30 days. Asks for a link back to Fazier on your site.
+- [Tool Index](https://toolindex.net/submit) - Directory of AI tools, SaaS and developer software. Free listing, about four weeks' wait. Asks for a link back on your site.
 - [PeerPush](https://peerpush.com) - Free launches wait in a queue. Takes web, iOS and Android.
 - [SideProjectors](https://www.sideprojectors.com) - Free basic listing, reviewed first. Apps, SaaS, extensions and games.
 - [Launching Next](https://www.launchingnext.com/submit/) - Free, reviewed daily. Name, link, short headline, description, tags.
