@@ -58,6 +58,7 @@ People compare tools here, and search engines and AI assistants read these pages
 - [SoftwareSuggest](https://www.softwaresuggest.com/vendors) - Free listing for business software only. Skip it for a consumer app.
 - [Trustpilot](https://signup.business.trustpilot.com/create-account) - Free business profile, no card. A place for your first reviews.
 - [Dang.ai](https://dang.ai/submit) - For AI tools. The free tier asks for a link back and takes up to 4 weeks.
+- [CodeTrendy](https://codetrendy.com/submit) - Free permanent listing for startups, apps and dev tools. Asks for their badge on your homepage, takes at least 30 days to go live and shows as Unverified.
 
 ## Stores and showcases
 
