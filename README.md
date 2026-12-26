@@ -1,6 +1,6 @@
 # Awesome free app launch places [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> 37 free places to list your app, launch it, and get your first users. Every entry checked by hand on November 25, 2026: it is alive, it takes new apps, and it has a real free option.
+> 38 free places to list your app, launch it, and get your first users. Every entry checked by hand on November 25, 2026: it is alive, it takes new apps, and it has a real free option.
 
 Made for app builders who shipped something and now need people to find it. Works for iPhone, Android, web apps, SaaS, Chrome extensions, Mac, Windows and games.
 
@@ -8,7 +8,7 @@ Made for app builders who shipped something and now need people to find it. Work
 
 ## Contents
 
-- [Launch sites](#launch-sites) (15)
+- [Launch sites](#launch-sites) (16)
 - [First users and testers](#first-users-and-testers) (4)
 - [Review sites and directories](#review-sites-and-directories) (7)
 - [Stores and showcases](#stores-and-showcases) (7)
@@ -37,6 +37,7 @@ One launch gives you a permanent product page and a first wave of visitors. Most
 - [Launch Igniter](https://launchigniter.com/submit) - Free launch, reviewed by hand, date not guaranteed. Asks you to show their badge.
 - [Startup Fame](https://startupfa.me/submit) - Free plan, live in about 7 days. Asks for their badge on your homepage.
 - [Startup Stash](https://startupstash.com) - Free application. Selective, and it can take weeks.
+-  [Digivated](https://digivated.com/submit) - Free indie launch platform, daily queue up to 5 launches a day, live 30 days, no badge. Instant Launch $1 once, live today, dofollow.
 
 ## First users and testers
 
