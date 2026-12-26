@@ -58,6 +58,7 @@ People compare tools here, and search engines and AI assistants read these pages
 - [SoftwareSuggest](https://www.softwaresuggest.com/vendors) - Free listing for business software only. Skip it for a consumer app.
 - [Trustpilot](https://signup.business.trustpilot.com/create-account) - Free business profile, no card. A place for your first reviews.
 - [Dang.ai](https://dang.ai/submit) - For AI tools. The free tier asks for a link back and takes up to 4 weeks.
+- [ScratchDB](https://scratchdb.com/submit/) - A directory of developer and AI tools. Free listing, live in about 3 weeks if approved. Their badge on your site moves you ahead in the free queue; tools outside their categories need a paid listing.
 
 ## Stores and showcases
 
