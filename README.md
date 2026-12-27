@@ -37,7 +37,7 @@ One launch gives you a permanent product page and a first wave of visitors. Most
 - [Launch Igniter](https://launchigniter.com/submit) - Free launch, reviewed by hand, date not guaranteed. Asks you to show their badge.
 - [Startup Fame](https://startupfa.me/submit) - Free plan, live in about 7 days. Asks for their badge on your homepage.
 - [Startup Stash](https://startupstash.com) - Free application. Selective, and it can take weeks.
--  [Digivated](https://digivated.com/submit) - Free indie launch platform, daily queue up to 5 launches a day, live 30 days, no badge. Instant Launch $1 once, live today, dofollow.
+- [Digivated](https://digivated.com/launch) - Free indie launch platform by Techwrk @techwrk: up to ten free launches go live each day in submission order just after midnight UTC, one free launch per maker per day, up to three active or queued projects per maker, each free launch stays on The Floor 30 days, no badge required. Instant Launch $1 once, live today, dofollow, no expiry, 10 permanent points. Extra points $0.10 each, earnable free. Launch at https://digivated.com/launch.
 
 ## First users and testers
 
