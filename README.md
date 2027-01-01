@@ -54,6 +54,7 @@ People compare tools here, and search engines and AI assistants read these pages
 - [G2](https://sell.g2.com/create-a-profile) - Free profile. G2 verifies a new product in 3 to 5 business days.
 - [AlternativeTo](https://alternativeto.net) - Free, any platform. Sign in, then Suggest new application. Long review queue; closed betas and single-purpose tools get declined.
 - [SaaSHub](https://www.saashub.com/services/submit) - Free submit form, approved by hand. List your competitors or it drops to the bottom of the queue.
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs.
 - [Crozdesk](https://vendor.crozdesk.com/user/signup) - Free vendor listing, usually reviewed within 48 hours.
 - [SoftwareSuggest](https://www.softwaresuggest.com/vendors) - Free listing for business software only. Skip it for a consumer app.
 - [Trustpilot](https://signup.business.trustpilot.com/create-account) - Free business profile, no card. A place for your first reviews.
